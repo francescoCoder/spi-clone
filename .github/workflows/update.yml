@@ -32,4 +32,3 @@ jobs:
             git commit -m "chore: aggiornamento rating $(date -u +'%Y-%m-%d %H:%M UTC')"
             git push
           fi
-Fai la stessa cosa per scripts/build_data.py se non l'hai ancora caricato: Add file → Creat
